@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+
+# Local SQLite database (created automatically when the app runs)
+instance/

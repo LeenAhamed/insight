@@ -1,0 +1,9 @@
+# Render Blueprint: one free web service for the Insight Flask app
+services:
+  - type: web
+    name: insight-survey
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    healthCheckPath: /health
