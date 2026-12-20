@@ -6,7 +6,8 @@ checked, scored by a **trained machine learning model**, and saved in an **SQLit
 
 **Course:** DS432 Web Development for Data Science · Taibah University
 
-**Public deployment URL:** https://YOUR-SERVICE-NAME.onrender.com  *(replace with the Render URL)*
+**Public deployment URL:** https://insight-wznj.onrender.com  
+**API test page:** https://insight-wznj.onrender.com/api-test
 
 ## Group Members and Contributions
 
