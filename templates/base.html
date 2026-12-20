@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{% block description %}Insight: a survey and analytics platform that turns customer feedback into clear findings and recommendations.{% endblock %}">
+  <title>{% block title %}Insight{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body data-page="{% block page %}{% endblock %}" data-title="{% block title_key %}{% endblock %}">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="{{ url_for('index') }}"><span class="logo-mark" aria-hidden="true"></span><span class="logo-text">In<span>sight</span></span></a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="{{ url_for('index') }}"{% if active == 'home' %} class="active" aria-current="page"{% endif %} data-i18n="nav_home">Home</a></li>
+        <li><a href="{{ url_for('records') }}"{% if active == 'records' %} class="active" aria-current="page"{% endif %} data-i18n="nav_records">Records</a></li>
+        <li><a href="{{ url_for('about') }}"{% if active == 'about' %} class="active" aria-current="page"{% endif %} data-i18n="nav_about">About</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions" id="headerActions"></div>
+  </div>
+</header>
+
+<main id="main">
+{% block content %}{% endblock %}
+</main>
+
+<footer class="site-footer">
+  <svg class="wave wave-top" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C320,100 640,0 960,40 C1180,68 1320,30 1440,48 L1440,0 L0,0 Z"/></svg>
+  <div class="container footer-inner">
+    <a class="logo" href="{{ url_for('index') }}"><span class="logo-mark" aria-hidden="true"></span><span class="logo-text">In<span>sight</span></span></a>
+    <p data-i18n="ft_team">Leen Ahmed (4453376) &middot; Jood Obaid (4470341) &middot; Taibah University</p>
+  </div>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

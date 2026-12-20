@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}API Test | Insight{% endblock %}
+{% block description %}Test page for the Insight prediction service: GET /health and POST /predict.{% endblock %}
+{% block page %}apitest{% endblock %}
+{% block title_key %}tt_api{% endblock %}
+{% block content %}
+  <section class="hero hero-small">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="blob blob-a"></span>
+      <span class="blob blob-b"></span>
+      <span class="spotlight" id="spotlight"></span>
+    </div>
+    <div class="container hero-inner hero-inner-single">
+      <div class="hero-text">
+        <h1 data-i18n="api_h1">Prediction Service Test</h1>
+        <p class="hero-lead" data-i18n="api_intro">This page calls the JSON endpoints of this server and shows each response with its HTTP status code.</p>
+        <p class="api-url"><span data-i18n="api_url">Service URL</span>: <strong id="apiOrigin">{{ request.host_url }}</strong></p>
+      </div>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,64 C240,120 480,0 720,48 C960,96 1200,24 1440,64 L1440,120 L0,120 Z"/></svg>
+  </section>
+
+  <div class="band">
+    <div class="container">
+      <p class="rec-more api-run"><button type="button" class="btn btn-glow" id="runTests" data-i18n="api_run">Run the three tests</button></p>
+      <div class="api-grid">
+        <section class="api-card" id="testHealth">
+          <h2><span class="api-method get">GET</span> /health</h2>
+          <p class="hint" data-i18n="api_t1">Service status</p>
+          <p class="api-status" data-status></p>
+          <pre class="api-body" data-body>-</pre>
+        </section>
+        <section class="api-card" id="testValid">
+          <h2><span class="api-method post">POST</span> /predict</h2>
+          <p class="hint" data-i18n="api_t2">Valid request</p>
+          <pre class="api-req">{"sector": "restaurants", "goal": "satisfaction", "branches": 3, "expected_responses": 450, "survey_language": "ar"}</pre>
+          <p class="api-status" data-status></p>
+          <pre class="api-body" data-body>-</pre>
+        </section>
+        <section class="api-card" id="testInvalid">
+          <h2><span class="api-method post">POST</span> /predict</h2>
+          <p class="hint" data-i18n="api_t3">Invalid request (expected 400)</p>
+          <pre class="api-req">{"sector": "restaurants", "goal": "satisfaction", "branches": 3, "expected_responses": -5, "survey_language": "ar"}</pre>
+          <p class="api-status" data-status></p>
+          <pre class="api-body" data-body>-</pre>
+        </section>
+      </div>
+    </div>
+  </div>
+{% endblock %}

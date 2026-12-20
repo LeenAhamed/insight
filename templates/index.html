@@ -1,0 +1,248 @@
+{% extends "base.html" %}
+{% block title %}Insight | Survey &amp; Analytics Platform{% endblock %}
+{% block page %}home{% endblock %}
+{% block title_key %}tt_home{% endblock %}
+{% block content %}
+
+  <!-- Hero: feedback flowing into insight -->
+  <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="blob blob-a"></span>
+      <span class="blob blob-b"></span>
+      <span class="blob blob-c"></span>
+      <span class="spotlight" id="spotlight"></span>
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1 data-i18n="hm_h1">Insight: Turn Feedback into Decisions</h1>
+        <p class="hero-lead" data-i18n="hm_intro">Insight is a survey and analytics platform for establishments in Saudi Arabia. Create a survey in Arabic or English, share it with a link or QR code, collect responses and get clear findings and recommendations for your establishment and each of its branches.</p>
+        <div class="hero-actions">
+          <a class="btn btn-glow" href="#plan" data-i18n="hm_plan_h">Plan Your First Survey</a>
+        </div>
+      </div>
+
+      <div class="hero-scene">
+        <div class="scene-orbit" aria-hidden="true">
+          <span class="chip chip-1">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span class="chip chip-2" lang="ar">خدمة سريعة</span>
+          <span class="chip chip-3">9 / 10</span>
+          <span class="chip chip-4">&#128522;</span>
+          <span class="chip chip-5" lang="ar">نظيف ومرتب</span>
+          <span class="chip chip-6">Yes</span>
+          <span class="chip chip-7">&#9733;&#9733;&#9733;&#9733;</span>
+        </div>
+        <img class="scene-img" src="{{ url_for('static', filename='images/project-image.svg') }}" alt="A phone showing an Insight survey question with a five-star rating, sending the answer to a live results card" data-i18n-alt="hm_img" width="480" height="420">
+      </div>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,64 C240,120 480,0 720,48 C960,96 1200,24 1440,64 L1440,120 L0,120 Z"/></svg>
+  </section>
+
+  <!-- What Insight does -->
+  <section class="band" id="intro">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 data-i18n="hm_value_h">What Insight Does</h2>
+        <p data-i18n="hm_value_p">Insight covers the full journey of a survey: an account for the establishment, a short setup, three ways to create a survey, sharing, a mobile-friendly participant page and an analysis that adapts to the questions and the branches.</p>
+      </div>
+      <div class="features">
+        <article class="feature reveal">
+          <span class="sticker st-1" aria-hidden="true"><svg viewBox="0 0 32 32"><path fill="#f9c23c" d="M10.52 7.052a1.17 1.17 0 0 1-.639-.636L8.93 4.257c-.178-.343-.69-.343-.858 0l-.952 2.16a1.28 1.28 0 0 1-.638.635l-1.214.524a.462.462 0 0 0 0 .838l1.214.524c.293.121.523.353.638.636l.952 2.169c.178.343.69.343.858 0l.952-2.17c.126-.282.356-.504.638-.635l1.214-.524a.462.462 0 0 0 0-.838zm15.054 6.503a3.73 3.73 0 0 1-1.922-1.977L20.79 4.81a1.432 1.432 0 0 0-2.58 0l-2.863 6.768a3.8 3.8 0 0 1-1.921 1.977l-3.622 1.64c-1.072.53-1.072 2.08 0 2.61l3.622 1.64a3.74 3.74 0 0 1 1.922 1.977l2.862 6.768a1.432 1.432 0 0 0 2.58 0l2.863-6.768a3.8 3.8 0 0 1 1.921-1.977l3.622-1.64c1.072-.53 1.072-2.08 0-2.61zM8.281 20.33c.16.392.454.696.822.872l1.55.725a.646.646 0 0 1 0 1.146l-1.55.725c-.368.176-.661.49-.822.872l-1.228 2.977a.61.61 0 0 1-1.106 0L4.72 24.67a1.66 1.66 0 0 0-.822-.872l-1.55-.725a.646.646 0 0 1 0-1.146l1.55-.725c.368-.176.661-.49.822-.872l1.228-2.977a.61.61 0 0 1 1.106 0z"/></svg></span>
+          <h3 data-i18n="ft1_h">Three ways to create</h3>
+          <p data-i18n="ft1_p">Describe your need to the AI assistant, start from a ready template for your sector, or build the survey manually.</p>
+        </article>
+        <article class="feature reveal">
+          <span class="sticker st-2" aria-hidden="true"><svg viewBox="0 0 32 32"><path fill="#83cbff" d="M2 16C2 8.28 8.28 2 16 2s14 6.28 14 14s-6.28 14-14 14S2 23.72 2 16m2.041-1h3.99a16 16 0 0 1 1.129-5H5.609a11.9 11.9 0 0 0-1.568 5m5.994 0H15v-5h-3.654a14 14 0 0 0-1.31 5M15 17h-4.965a14 14 0 0 0 1.31 5H15zm0 7h-2.494A14 14 0 0 0 15 26.73zm4.005 3.62A12 12 0 0 0 24.94 24h-3.074a16 16 0 0 1-2.86 3.62M22.84 22h3.55v.002A11.9 11.9 0 0 0 27.959 17h-3.99a16 16 0 0 1-1.13 5m-.875-5H17v5h3.654a14 14 0 0 0 1.31-5m2.004-2h3.99a11.9 11.9 0 0 0-1.569-5.002V10h-3.55a16 16 0 0 1 1.13 5m-3.315-5H17v5h4.965a14 14 0 0 0-1.31-5m1.212-2h3.073a12 12 0 0 0-5.926-3.618A16 16 0 0 1 21.865 8M17 5.27V8h2.494A14 14 0 0 0 17 5.27m-2 0A14 14 0 0 0 12.506 8H15zM17 24v2.73A14 14 0 0 0 19.494 24zM5.609 22h3.554a16 16 0 0 1-1.132-5H4.04c.15 1.81.703 3.506 1.568 5M13 27.621A16 16 0 0 1 10.14 24H7.06a12 12 0 0 0 5.941 3.621M10.134 8a16 16 0 0 1 2.853-3.617A12 12 0 0 0 7.061 8z"/></svg></span>
+          <h3 data-i18n="ft2_h">Arabic and English</h3>
+          <p data-i18n="ft2_p">Choose the platform language and the language of every survey separately. Arabic pages read right-to-left.</p>
+        </article>
+        <article class="feature reveal">
+          <span class="sticker st-3" aria-hidden="true"><svg viewBox="0 0 32 32"><g fill="none"><path fill="#7167a4" d="M13.5 2a3 3 0 0 0-3 3v2h19V5a3 3 0 0 0-3-3zm0 28a3 3 0 0 1-3-3v-2h19v2a3 3 0 0 1-3 3z"/><path fill="#321b41" d="M10.5 6h19v20h-19z"/><path fill="#00a6ed" d="M18 10a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zm-5 5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zm6 4a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1z"/><path fill="#ff822d" d="M13 10a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zm0 10a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zm11-6a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1z"/><path fill="#00a6ed" d="m11.58 15.58l-4.54-4.13a.518.518 0 0 0-.87.39v1.81c0 .29-.23.52-.52.52H3.76a.76.76 0 0 0-.76.76v2.08c0 .42.34.76.76.76h1.89c.29 0 .52.23.52.52v1.81c0 .45.54.69.87.39l4.54-4.13c.23-.21.23-.57 0-.78"/><path fill="#fcd53f" d="M23 10a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zm-5 5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zm6 4a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1z"/></g></svg></span>
+          <h3 data-i18n="ft3_h">Link and QR code</h3>
+          <p data-i18n="ft3_p">Share each survey by link or QR code. Participants answer on their phone without an account.</p>
+        </article>
+        <article class="feature reveal">
+          <span class="sticker st-4" aria-hidden="true"><svg viewBox="0 0 32 32"><g fill="none"><path fill="#e1d8ec" d="M2 6a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v20c0 1.48-.804 2.773-2 3.465L26.554 29a4 4 0 0 0-3.014.23L22 30h-3l-3-1.5l-3 1.5h-3l-1.54-.77A4 4 0 0 0 5.446 29L4 29.465A4 4 0 0 1 2 26z"/><path fill="#b4acbc" d="M10 11v10H2v1h8v8h1v-8h10v8h1v-8h8v-1h-8V11h8v-1h-8V2h-1v8H11V2h-1v8H2v1zm1 0h10v10H11z"/><path fill="#00d26a" d="M6 30h4V10.214C10 9.542 9.453 9 8.774 9H5.226C4.547 9 4 9.542 4 10.213v19.252c.588.34 1.271.535 2 .535"/><path fill="#f70a8d" d="M17.774 17h-3.548c-.679 0-1.226.542-1.226 1.214V30h6V18.214c0-.672-.547-1.214-1.226-1.214"/><path fill="#00a6ed" d="M22 30h4c.729 0 1.412-.195 2-.535V7.209C28 6.539 27.453 6 26.774 6h-3.548C22.547 6 22 6.54 22 7.209z"/></g></svg></span>
+          <h3 data-i18n="ft4_h">Analysis that adapts</h3>
+          <p data-i18n="ft4_p">Results follow the question types and your branches, and Insight clearly says when the data is not enough.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sector examples: interactive tabs -->
+  <section class="band band-sectors" id="sectors">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 data-i18n="hm_sectors_h">Examples by Sector</h2>
+      </div>
+      <div class="sector-switch reveal">
+        <div class="sector-tabs" role="tablist" aria-label="Sectors">
+          <button type="button" class="sector-tab is-active" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true"><span class="tab-dot" aria-hidden="true"><svg viewBox="0 0 32 32"><g fill="none"><path fill="#cdc4d6" d="M16.5 28C22.851 28 28 22.851 28 16.5S22.851 5 16.5 5S5 10.149 5 16.5S10.149 28 16.5 28"/><path fill="#e1d8ec" d="M16.5 24.5a8 8 0 1 0 0-16a8 8 0 0 0 0 16"/><path fill="#998ea4" d="M6.82 6.31a.68.68 0 0 0-.68.68v2.69c0 .2-.16.35-.35.35c-.2 0-.35-.16-.35-.35V7.02c0-.37-.29-.7-.66-.71c-.39-.01-.71.3-.71.68v2.69c0 .2-.16.35-.35.35c-.2 0-.35-.16-.35-.35V7.02c0-.37-.29-.7-.66-.71c-.39-.01-.71.3-.71.68v4.58c0 .902.437 1.707 1.109 2.209c.601.339.601 1.891.601 1.891v10.02c0 .52.42.94.94.94h.23c.52 0 .94-.42.94-.94V15.67s0-1.491.601-1.891A2.76 2.76 0 0 0 7.53 11.57V6.99a.72.72 0 0 0-.71-.68m21.54 0c.9 0 1.63.73 1.63 1.63V25.7c0 .52-.42.94-.94.94h-.23c-.52 0-.94-.42-.94-.94v-8.617a3.15 3.15 0 0 1-1.85-2.883V8.65a2.32 2.32 0 0 1 2.33-2.34"/></g></svg></span><span data-i18n="sx1_h">Restaurants &amp; cafes</span></button>
+          <button type="button" class="sector-tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1"><span class="tab-dot" aria-hidden="true"><svg viewBox="0 0 32 32"><g fill="none"><path fill="#f9c23c" d="M28.61 30H16.43c-.78 0-1.42-.632-1.42-1.424V15.424c0-.782.63-1.424 1.42-1.424h12.18c.78 0 1.42.632 1.42 1.424v13.162A1.42 1.42 0 0 1 28.61 30"/><path fill="#ff6723" d="M17.563 16.031a.5.5 0 0 1 .5.5v2.684c0 2.035 1.94 3.8 4.484 3.8c2.553 0 4.484-1.764 4.484-3.8V16.53a.5.5 0 0 1 1 0v2.684c0 2.721-2.522 4.8-5.484 4.8c-2.95 0-5.485-2.078-5.485-4.8V16.53a.5.5 0 0 1 .5-.5"/><path fill="#00a6ed" d="M18.13 27.966H3.73c-.95 0-1.73-.77-1.73-1.73V9.726c0-.95.77-1.73 1.73-1.73h14.4c.95 0 1.73.77 1.73 1.73v16.52c0 .95-.77 1.72-1.73 1.72"/><path fill="#0074ba" d="M11.016 2C7.746 2 5 4.375 5 7.425V10.5a.5.5 0 0 0 1 0V7.425C6 5.031 8.189 3 11.016 3s5.015 2.031 5.015 4.425V10.5a.5.5 0 0 0 1 0V7.425c0-3.05-2.746-5.425-6.015-5.425M2 14.69h17.86v2.33H2zm0 4.49h17.86v2.33H2zm17.86 4.49H2V26h17.86z"/></g></svg></span><span data-i18n="sx2_h">Retail &amp; e-commerce</span></button>
+          <button type="button" class="sector-tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1"><span class="tab-dot" aria-hidden="true"><svg viewBox="0 0 32 32"><g fill="none"><path fill="#8c5543" d="M2 15h28v13a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/><path fill="#6d4534" d="M11.1 9H4a2 2 0 0 0-2 2v4a4 4 0 0 0 4 4h20a4 4 0 0 0 4-4v-4a2 2 0 0 0-2-2h-7.1a5.002 5.002 0 0 0-9.8 0m2.07 0a3.001 3.001 0 0 1 5.66 0z"/><path fill="#d3883e" d="m13 19l3-1l3 1v2a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1z"/><path fill="#e19747" d="M13 18a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1h-6z"/></g></svg></span><span data-i18n="sx3_h">Companies &amp; HR</span></button>
+          <button type="button" class="sector-tab" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" tabindex="-1"><span class="tab-dot" aria-hidden="true"><svg viewBox="0 0 32 32"><g fill="none"><path fill="#533566" d="M19.3 23.138h-6.64c-3.84 0-6.95-3.11-6.95-6.95v-4.36h20.53v4.36c.01 3.84-3.1 6.95-6.94 6.95"/><path fill="#321b41" d="m17.13 5.278l12.28 6.29c.76.39.76 1.48 0 1.87l-12.28 6.29c-.72.37-1.56.37-2.28 0l-12.28-6.29c-.76-.39-.76-1.48 0-1.87l12.28-6.29a2.48 2.48 0 0 1 2.28 0"/><path fill="#ffb02e" d="M15.15 12.048c.19-.41.68-.57 1.08-.37l6.71 3.44c.27.14.43.41.43.71v6.28a1.83 1.83 0 0 1 .97 2.1v.02c-.01.04-.02.09-.04.13c0 .01-.01.02-.01.03c-.01.04-.03.08-.05.12c0 .01-.01.02-.01.02c-.05.11-.12.22-.19.31c-.01.02-.02.03-.04.05l.47 2.2a1.94 1.94 0 0 1-1.9 2.35a1.94 1.94 0 0 1-1.9-2.35l.47-2.2c-.25-.31-.4-.7-.4-1.13c0-.25.05-.49.14-.7c0-.01.01-.02.02-.03c.01-.03.03-.07.05-.1c.02-.04.04-.08.07-.12c.01-.01.01-.02.02-.03c.18-.28.44-.51.74-.66v-5.8l-6.25-3.2c-.39-.2-.57-.68-.38-1.07"/></g></svg></span><span data-i18n="sx4_h">Education &amp; events</span></button>
+        </div>
+        <div class="sector-stage">
+          <div class="sector-panel is-active" role="tabpanel" id="panel-1" aria-labelledby="tab-1"><p data-i18n="sx1_p">Measure food quality, speed of service and prices, and compare branches. Print the QR code on tables and receipts.</p></div>
+          <div class="sector-panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden><p data-i18n="sx2_p">Evaluate products, availability, checkout and delivery, and find the reasons customers do not buy.</p></div>
+          <div class="sector-panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden><p data-i18n="sx3_p">Run employee satisfaction surveys, measure engagement and find the teams that need support.</p></div>
+          <div class="sector-panel" role="tabpanel" id="panel-4" aria-labelledby="tab-4" hidden><p data-i18n="sx4_p">Evaluate courses and events: content, organization and benefit, and plan the next program.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plan form -->
+  <section class="band band-plan" id="plan">
+    <div class="container plan-layout">
+      <div class="plan-intro reveal">
+        <h2 data-i18n="hm_plan_h">Plan Your First Survey</h2>
+        <p data-i18n="hm_plan_p">Answer a few questions. Insight's model predicts how reliable your results will be, saves your plan, and shows the template, example questions and analyses it would prepare for you.</p>
+        <div class="plan-deco" aria-hidden="true">
+          <img class="d-main" src="{{ url_for('static', filename='images/3d/clipboard.png') }}" alt="" width="150" height="150">
+          <img class="d-mag" src="{{ url_for('static', filename='images/3d/magnifier.png') }}" alt="" width="84" height="84">
+          <img class="d-chart" src="{{ url_for('static', filename='images/3d/bar-chart.png') }}" alt="" width="96" height="96">
+          <img class="d-spark" src="{{ url_for('static', filename='images/3d/sparkles.png') }}" alt="" width="60" height="60">
+        </div>
+      </div>
+
+      <div class="plan-panel reveal">
+        <form id="planForm" method="post" action="{{ url_for('index') }}#plan" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="planName" data-i18n="pl_name">Establishment name</label>
+              <input type="text" id="planName" name="planName" value="{{ form.name or '' }}" maxlength="80" placeholder="e.g. Rukn Al-Bunn Cafes" data-i18n-ph="pl_name_ph">
+            </div>
+            <div class="field">
+              <label for="planSector" data-i18n="pl_sector">Sector</label>
+              <select id="planSector" name="planSector" data-selected="{{ form.sector or '' }}">
+                <option value="">-- Select your sector --</option>
+                {% for key, name in sector_names.items() %}<option value="{{ key }}"{% if form.sector == key %} selected{% endif %}>{{ name }}</option>{% endfor %}
+              </select>
+            </div>
+            <div class="field">
+              <label for="planGoal" data-i18n="pl_goal">Main goal of the survey</label>
+              <select id="planGoal" name="planGoal" data-selected="{{ form.goal or '' }}">
+                <option value="">-- Select a goal --</option>
+                {% for key, name in goal_names.items() %}<option value="{{ key }}"{% if form.goal == key %} selected{% endif %}>{{ name }}</option>{% endfor %}
+              </select>
+            </div>
+            <div class="field">
+              <label for="planResponses" data-i18n="pl_responses">Expected responses per month</label>
+              <input type="number" id="planResponses" name="planResponses" value="{{ form.responses or '' }}" min="1" max="100000" step="1" placeholder="e.g. 120" data-i18n-ph="pl_responses_ph">
+            </div>
+          </div>
+          {% set mode = form.branch_mode or 'single' %}
+          <fieldset>
+            <legend data-i18n="pl_branches">Number of branches</legend>
+            <div class="radio-row">
+              <label class="check"><input type="radio" name="planBranchMode" value="single"{% if mode == 'single' %} checked{% endif %}> <span data-i18n="opt_one_branch">One branch</span></label>
+              <label class="check"><input type="radio" name="planBranchMode" value="multiple"{% if mode == 'multiple' %} checked{% endif %}> <span data-i18n="opt_several_branches">Several branches</span></label>
+              <label class="check"><input type="radio" name="planBranchMode" value="none"{% if mode == 'none' %} checked{% endif %}> <span data-i18n="opt_na">Not applicable</span></label>
+            </div>
+            <div class="field{% if mode != 'multiple' %} hidden{% endif %}" id="planCountField">
+              <label for="planBranchCount" data-i18n="pl_count">How many branches?</label>
+              <input type="number" id="planBranchCount" name="planBranchCount" value="{{ form.branch_count or '' }}" min="2" max="500" step="1" placeholder="e.g. 3" data-i18n-ph="pl_count_ph">
+            </div>
+          </fieldset>
+          {% set lang = form.language or 'ar' %}
+          <fieldset>
+            <legend data-i18n="pl_lang">Survey language</legend>
+            <div class="radio-row">
+              <label class="check"><input type="radio" name="planLang" value="ar"{% if lang == 'ar' %} checked{% endif %}> <span>العربية</span></label>
+              <label class="check"><input type="radio" name="planLang" value="en"{% if lang == 'en' %} checked{% endif %}> <span>English</span></label>
+            </div>
+          </fieldset>
+          <button type="submit" class="btn btn-glow btn-wide" data-i18n="pl_submit">Preview My Insight Plan</button>
+          <p id="planError" class="error" role="alert"{% if error_key %} data-msg="{{ error_key }}"{% endif %}>{{ error_text }}</p>
+        </form>
+        {% if result %}
+        <div id="planResult" class="result-box" aria-live="polite"
+             data-plan='{{ {"name": result.establishment, "sector": result.sector, "goal": result.goal, "mode": result.branch_mode, "count": result.branches, "responses": result.expected_responses, "lang": result.survey_language} | tojson }}'>
+          <p class="ml-badge" data-i18n="ml_badge">Real prediction from a trained machine learning model</p>
+          <h3 id="planTitle">Insight plan for {{ result.establishment }}</h3>
+          <div class="ml-pred level-{{ result.predicted_reliability | lower }}">
+            <p class="ml-label" data-i18n="ml_label">Predicted result reliability</p>
+            <p class="ml-value"><strong data-level="{{ result.predicted_reliability }}">{{ result.predicted_reliability }}</strong>
+              <span class="ml-conf"><span data-i18n="ml_conf">Confidence</span> {{ (result.confidence * 100) | round | int }}%</span></p>
+            <div class="ml-meter"><span style="--w: {{ (result.confidence * 100) | round | int }}%"></span></div>
+            <p class="ml-why" data-why="{{ result.predicted_reliability }}"></p>
+          </div>
+          <p class="saved-note"><span data-i18n="ml_saved">Saved in the database as record</span> <strong>{{ result.record_id() }}</strong> &middot; <a href="{{ url_for('records') }}" data-i18n="rec_all">View all records</a></p>
+          <div id="planDetails"></div>
+        </div>
+        {% endif %}
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works: a timeline that fills while scrolling -->
+  <section class="band" id="how">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 data-i18n="hm_how_h">How It Works</h2>
+      </div>
+      <ol class="how-list" id="howList">
+        <li data-i18n="hw1"><strong>Create an account</strong> for yourself. Your establishment is a separate workspace that holds the branches, surveys and results.</li>
+        <li data-i18n="hw2"><strong>Set up the establishment</strong> in four short steps: sector, type, information and goals ("Other" is always available).</li>
+        <li data-i18n="hw3"><strong>Create a survey</strong> with AI, a template or manually, choose its language, dates, branches and privacy, then review it before publishing.</li>
+        <li data-i18n="hw4"><strong>Share</strong> the link or QR code. Participants answer one question at a time with a progress bar and review their answers before sending.</li>
+        <li data-i18n="hw5"><strong>Analyze</strong>: results summary, AI analysis, comparisons and a report with recommendations. Every result explains why it is shown.</li>
+        <li data-i18n="hw6"><strong>No misleading numbers</strong>: comparisons and conclusions appear only when the data is enough; otherwise Insight says "not applicable" or "insufficient data".</li>
+      </ol>
+
+      <div class="tables-duo">
+        <div class="table-wrap reveal">
+          <table>
+            <caption data-i18n="tb1_cap">How each question type is analyzed</caption>
+            <thead><tr><th scope="col" data-i18n="tb1_c1">Question type</th><th scope="col" data-i18n="tb1_c2">Analysis</th></tr></thead>
+            <tbody>
+              <tr><td data-i18n="tb1_r1a">Rating (1-5)</td><td data-i18n="tb1_r1b">Distribution, average, share of high and low ratings</td></tr>
+              <tr><td data-i18n="tb1_r2a">Agreement scale (Likert)</td><td data-i18n="tb1_r2b">Agree / neutral / disagree split</td></tr>
+              <tr><td data-i18n="tb1_r3a">Scale 0-10</td><td data-i18n="tb1_r3b">Net Promoter Score (promoters minus detractors)</td></tr>
+              <tr><td data-i18n="tb1_r4a">Yes / No, single and multiple choice</td><td data-i18n="tb1_r4b">Percentage of respondents for each answer</td></tr>
+              <tr><td data-i18n="tb1_r5a">Number</td><td data-i18n="tb1_r5b">Average, median, range and outliers (1.5 x IQR)</td></tr>
+              <tr><td data-i18n="tb1_r6a">Date and ranking</td><td data-i18n="tb1_r6b">Date range and common month; average position of each option</td></tr>
+              <tr><td data-i18n="tb1_r7a">Open text</td><td data-i18n="tb1_r7b">Most frequent words (needs at least 5 comments)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-wrap reveal">
+          <table>
+            <caption data-i18n="tb2_cap">Analysis rules</caption>
+            <thead><tr><th scope="col" data-i18n="tb2_c1">Rule</th><th scope="col" data-i18n="tb2_c2">Condition</th></tr></thead>
+            <tbody>
+              <tr><td><span class="pill high" data-i18n="tb2_r1a">High satisfaction</span></td><td data-i18n="tb2_r1b">Average 4.0 or more and less than 10% low ratings</td></tr>
+              <tr><td><span class="pill medium" data-i18n="tb2_r2a">Medium satisfaction</span></td><td data-i18n="tb2_r2b">Average 3.0 or more and less than 25% low ratings</td></tr>
+              <tr><td><span class="pill low" data-i18n="tb2_r3a">Low satisfaction</span></td><td data-i18n="tb2_r3b">Anything else</td></tr>
+              <tr><td data-i18n="tb2_r4a">Branch comparison</td><td data-i18n="tb2_r4b">2+ branches, a rating question and at least 5 responses per branch</td></tr>
+              <tr><td data-i18n="tb2_r5a">Small sample warning</td><td data-i18n="tb2_r5b">Fewer than 10 responses</td></tr>
+              <tr><td data-i18n="tb2_r6a">Recommendations</td><td data-i18n="tb2_r6b">Only linked to an observation from the data, never directly from raw data</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Saved plans: read from the SQLite database -->
+  <section class="band band-records" id="records">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 data-i18n="hm_rec_h">Registered Establishments</h2>
+      </div>
+      <p class="db-note reveal" data-i18n="hm_rec_db"><strong>Saved in the database:</strong> every valid plan submitted above is stored in SQLite with Flask-SQLAlchemy, together with the model's prediction. The table shows the latest five records, read from the database.</p>
+      <div class="table-wrap reveal">
+        <table>
+          <caption><span data-i18n="rec_cap_latest">Latest saved plans</span> ({{ latest | length }} / {{ total }})</caption>
+          {% include "_records_head.html" %}
+          <tbody id="estRecords">
+            {% for p in latest %}{% include "_record_row.html" %}
+            {% else %}<tr><td colspan="8" data-i18n="rec_empty">No plans saved yet. Submit the form above to add the first record.</td></tr>{% endfor %}
+          </tbody>
+        </table>
+      </div>
+      <p class="rec-more reveal"><a class="btn btn-glow" href="{{ url_for('records') }}" data-i18n="rec_all">View all records</a></p>
+    </div>
+  </section>
+{% endblock %}

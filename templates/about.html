@@ -1,0 +1,149 @@
+{% extends "base.html" %}
+{% block title %}About | Insight{% endblock %}
+{% block description %}About Insight: problem statement, target users, objective, inputs, output, prediction model, future development and team.{% endblock %}
+{% block page %}about{% endblock %}
+{% block title_key %}tt_about{% endblock %}
+{% block content %}
+
+  <section class="hero hero-small">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="blob blob-a"></span>
+      <span class="blob blob-b"></span>
+      <span class="spotlight" id="spotlight"></span>
+    </div>
+    <div class="container hero-inner hero-inner-single">
+      <div class="hero-text">
+        <h1 data-i18n="ab_h1">About Insight</h1>
+        <p class="hero-lead" data-i18n="ab_intro">Insight is a survey and analytics platform for establishments in Saudi Arabia, from single-branch businesses to organizations with many branches. Here is the problem it solves, who it is for and what it gives back.</p>
+      </div>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,64 C240,120 480,0 720,48 C960,96 1200,24 1440,64 L1440,120 L0,120 Z"/></svg>
+  </section>
+
+  <!-- Problem, users, objective -->
+  <div class="band">
+    <div class="container story">
+      <section class="story-row reveal">
+        <span class="sticker sticker-lg st-1" aria-hidden="true"><svg viewBox="0 0 32 32"><g fill="none"><path fill="#ffb02e" d="m14.839 5.668l-12.66 21.93c-.51.89.13 2.01 1.16 2.01h25.32c1.03 0 1.67-1.11 1.16-2.01l-12.66-21.93c-.52-.89-1.8-.89-2.32 0"/><path fill="#000" d="M14.599 21.498a1.4 1.4 0 1 0 2.8-.01v-9.16c0-.77-.62-1.4-1.4-1.4c-.77 0-1.4.62-1.4 1.4zm2.8 3.98a1.4 1.4 0 1 1-2.8 0a1.4 1.4 0 0 1 2.8 0"/></g></svg></span>
+        <div>
+          <h2 data-i18n="ab_problem">Problem Statement</h2>
+          <p data-i18n="ab_problem_p">Many establishments collect feedback with general form tools, then the answers stay in spreadsheets. Owners cannot easily see what the numbers mean, which branch needs attention, or what to do next. Most tools also show the same report for every survey, even when the questions, the sector and the number of branches are different.</p>
+        </div>
+      </section>
+      <section class="story-row reveal">
+        <span class="sticker sticker-lg st-2" aria-hidden="true"><svg viewBox="0 0 32 32"><g fill="none"><path fill="#321b41" d="M15.84 23.93q.09.068.174.141q.084-.073.176-.141a11.07 11.07 0 0 1 12.65 0A2.91 2.91 0 0 1 30 26.29V30H2v-3.68a2.93 2.93 0 0 1 1.19-2.39a11.07 11.07 0 0 1 12.65 0"/><path fill="#533566" d="M10.67 7.93h-2.3a4.24 4.24 0 0 0-4.23 4.83l.067 1.022a1.71 1.71 0 0 0 .224 3.397l.099 1.501a4.05 4.05 0 0 0 3.15 3.427v.933a1.81 1.81 0 1 0 3.62 0v-.923a4.05 4.05 0 0 0 3.2-3.437l.094-1.503a1.71 1.71 0 0 0 1.396-.867a1.71 1.71 0 0 0 1.441.87l.099 1.5a4.05 4.05 0 0 0 3.15 3.427v.933a1.81 1.81 0 1 0 3.62 0v-.923a4.05 4.05 0 0 0 3.2-3.437l.094-1.503a1.71 1.71 0 0 0 .212-3.39l.064-1.027a4.26 4.26 0 0 0-4.2-4.83h-2.3a4.24 4.24 0 0 0-4.23 4.83l.067 1.022a1.71 1.71 0 0 0-1.217.848a1.71 1.71 0 0 0-1.184-.843l.064-1.027a4.26 4.26 0 0 0-4.2-4.83"/></g></svg></span>
+        <div>
+          <h2 data-i18n="ab_users">Target Users</h2>
+          <ul class="dot-list">
+            <li data-i18n="ab_u1">Owners and managers of restaurants, cafes, stores, companies and other establishments</li>
+            <li data-i18n="ab_u2">Organizations with several branches that need to compare them</li>
+            <li data-i18n="ab_u3">HR teams that measure employee satisfaction</li>
+            <li data-i18n="ab_u4">Participants (customers, employees, attendees), who answer without an account</li>
+          </ul>
+        </div>
+      </section>
+      <section class="story-row reveal">
+        <span class="sticker sticker-lg st-3" aria-hidden="true"><svg viewBox="0 0 32 32"><g fill="none"><path fill="#f4f4f4" d="M14 28.292c5.684 0 10.292-4.608 10.292-10.292S19.684 7.708 14 7.708S3.708 12.316 3.708 18S8.316 28.292 14 28.292"/><path fill="#f8312f" d="M26 18c0-6.627-5.373-12-12-12S2 11.373 2 18s5.373 12 12 12s12-5.373 12-12m-3 0a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9 6a6 6 0 1 1 0-12a6 6 0 0 1 0 12m3-6a3 3 0 1 0-6 0a3 3 0 0 0 6 0"/><path fill="#9b9b9b" d="M14.25 17.742a.864.864 0 0 0 1.232 0l4.26-4.254a.86.86 0 0 0 0-1.23a.864.864 0 0 0-1.232 0l-4.26 4.254a.88.88 0 0 0 0 1.23"/><path fill="#46a4fb" d="m19.658 10.093l-.45-1.59c-.54-1.9-.01-3.95 1.39-5.34l.89-.89a.906.906 0 0 1 1.52.39L24 6zM22 12.33l1.572.458c1.878.55 3.904.01 5.278-1.416l.88-.906c.494-.5.277-1.356-.385-1.55L26 8z"/><path fill="#50e2ff" d="M15.85 16.152a2.892 2.892 0 0 0 4.307-.24l5.424-6.798a1.92 1.92 0 0 0-2.698-2.696l-6.802 5.42a2.904 2.904 0 0 0-.231 4.314"/><path fill="#46a4fb" d="M21.258 10.742a.86.86 0 0 0 1.23 0l4.254-4.254a.86.86 0 0 0 0-1.23a.86.86 0 0 0-1.23 0l-4.254 4.254a.86.86 0 0 0 0 1.23"/></g></svg></span>
+        <div>
+          <h2 data-i18n="ab_objective">Project Objective</h2>
+          <p data-i18n="ab_objective_p">To give each establishment one simple workspace where it can create a survey (with AI, a template or manually) in Arabic or English, share it, collect responses and receive an analysis that fits its questions and branches, with findings and recommendations that are always based on the data.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- Inputs and output -->
+  <div class="band band-io">
+    <div class="container io-flow">
+      <section class="io-side reveal">
+        <h2 data-i18n="ab_inputs">Inputs Used by Insight</h2>
+        <ul class="dot-list">
+          <li data-i18n="ab_i1"><strong>Survey plan form:</strong> establishment name (text), sector and goal (select), number of branches (radio + number), expected responses (number), survey language (radio). The form is sent to Flask with POST and checked on the server.</li>
+        </ul>
+      </section>
+      <div class="io-arrow" aria-hidden="true"><span></span><span></span><span></span></div>
+      <section class="io-side reveal">
+        <h2 data-i18n="ab_output">Expected Output</h2>
+        <ul class="dot-list">
+          <li data-i18n="ab_o1">A survey plan (template, example questions and analyses) and a real machine learning prediction of how reliable the results will be: High, Medium or Low, with its confidence</li>
+          <li data-i18n="ab_o5">Clear "not applicable" or "insufficient data" messages instead of misleading numbers</li>
+        </ul>
+        <p class="hint" data-i18n="ab_output_note">Every valid plan and its prediction are saved in an SQLite database and listed on the Records page.</p>
+      </section>
+    </div>
+  </div>
+
+
+  <!-- Prediction model -->
+  <section class="band" id="model">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 data-i18n="ab_model_h">Prediction Model</h2>
+        <p data-i18n="ab_model_p">Insight predicts whether a survey plan will collect enough complete answers to give reliable results, so the establishment can adjust the plan before it starts.</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table class="model-table">
+          <caption data-i18n="ab_model_cap">Model summary</caption>
+          <tbody>
+            <tr><th scope="row" data-i18n="ab_m1">Dataset</th><td data-i18n="ab_m1v">Synthetic demonstration dataset of 3,000 survey plans (ml/data/survey_plans_demo.csv), clearly labelled as demo data</td></tr>
+            <tr><th scope="row" data-i18n="ab_m2">Input features</th><td data-i18n="ab_m2v">Sector, survey goal, survey language, number of branches, expected monthly responses</td></tr>
+            <tr><th scope="row" data-i18n="ab_m3">Prediction target</th><td data-i18n="ab_m3v">Result reliability: High, Medium or Low</td></tr>
+            <tr><th scope="row" data-i18n="ab_m4">Model</th><td data-i18n="ab_m4v">scikit-learn Pipeline: one-hot encoding + Random Forest classifier (saved with joblib)</td></tr>
+            <tr><th scope="row" data-i18n="ab_m5">Evaluation</th><td><span data-i18n="ab_m5v">Accuracy on a 20% test set</span>: <strong>{{ (metrics.accuracy * 100) | round(1) }}%</strong> ({{ metrics.test_rows }} <span data-i18n="ab_m5u">test plans</span>)</td></tr>
+            <tr><th scope="row" data-i18n="ab_m6">Prediction service</th><td><code>POST /predict</code> (JSON) &middot; <code>GET /health</code> &middot; <a href="{{ url_for('api_test') }}" data-i18n="ab_api_link">API test page</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Future development as a roadmap -->
+  <section class="band">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 data-i18n="ab_future">Future Development</h2>
+      </div>
+      <ol class="roadmap">
+        <li class="reveal" data-i18n="ab_f1"><strong>Real survey responses:</strong> collect answers through a participant page and store every response in the database.</li>
+        <li class="reveal" data-i18n="ab_f2"><strong>Satisfaction model:</strong> train a model on real responses to predict satisfaction and the questions that affect it most, plus Arabic sentiment analysis for comments.</li>
+        <li class="reveal" data-i18n="ab_f3"><strong>Accounts:</strong> sign-in with hashed passwords so each establishment sees only its own plans and results.</li>
+        <li class="reveal" data-i18n="ab_f4"><strong>Later:</strong> a cloud database, real QR codes, PDF reports and sending surveys by email or messaging.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <div class="band band-records">
+    <div class="container team-wrap">
+      <section class="team-block reveal">
+        <h2 data-i18n="ab_members">Group Members</h2>
+        <ul class="team-list">
+          <li><span class="avatar"><img src="{{ url_for('static', filename='images/leen.jpg') }}" alt="Profile picture of Leen Ahmed" data-i18n-alt="tm_leen_img" width="64" height="64"></span><span class="member"><span data-i18n="tm_leen">Leen Ahmed</span><span class="member-id"><span data-i18n="tm_id">University ID</span>: 4453376</span></span></li>
+          <li><span class="avatar av-2"><img src="{{ url_for('static', filename='images/jood.jpg') }}" alt="Profile picture of Jood Obaid" data-i18n-alt="tm_jood_img" width="64" height="64"></span><span class="member"><span data-i18n="tm_jood">Jood Obaid</span><span class="member-id"><span data-i18n="tm_id2">University ID</span>: 4470341</span></span></li>
+        </ul>
+        <p class="team-uni" data-i18n="tm_uni">Taibah University</p>
+      </section>
+
+      <section class="reveal">
+        <h2 data-i18n="ab_team">Team Contribution</h2>
+        <div class="table-wrap">
+          <table>
+            <caption data-i18n="ab_team_cap">Tasks completed by each member</caption>
+            <thead><tr><th scope="col" data-i18n="ab_tc1">Member</th><th scope="col" data-i18n="ab_tc2">Main tasks</th><th scope="col" data-i18n="ab_tc3">Files</th></tr></thead>
+            <tbody>
+              <tr><td data-i18n="tm_leen2">Leen Ahmed</td><td data-i18n="ab_t1">Flask application and routes, Jinja templates, POST form with server-side validation, SQLite database with Flask-SQLAlchemy and the Records page</td><td>app.py, templates/</td></tr>
+              <tr><td data-i18n="tm_jood2">Jood Obaid</td><td data-i18n="ab_t2">Demonstration dataset, model training and evaluation, /predict and /health API, deployment on Render, evidence PDF and README</td><td>ml/, model/, render.yaml, README.md</td></tr>
+              <tr><td data-i18n="ab_all">All members</td><td data-i18n="ab_t5">Testing valid and invalid inputs, the API and the restart test, and reviewing the whole application together</td><td data-i18n="ab_all_files">Whole project</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="band cta-band">
+    <div class="container cta-inner reveal">
+      <a class="btn btn-glow" href="{{ url_for('index') }}#plan" data-i18n="hm_plan_h">Plan Your First Survey</a>
+    </div>
+  </div>
+{% endblock %}

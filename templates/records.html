@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Records | Insight{% endblock %}
+{% block description %}All survey plans saved in the Insight database, with the model's prediction for each plan.{% endblock %}
+{% block page %}records{% endblock %}
+{% block title_key %}tt_records{% endblock %}
+{% block content %}
+  <section class="hero hero-small">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="blob blob-a"></span>
+      <span class="blob blob-b"></span>
+      <span class="spotlight" id="spotlight"></span>
+    </div>
+    <div class="container hero-inner hero-inner-single">
+      <div class="hero-text">
+        <h1 data-i18n="rc_h1">Saved Survey Plans</h1>
+        <p class="hero-lead" data-i18n="rc_intro">Every plan on this page comes from the SQLite database through a Flask-SQLAlchemy query, newest first. Plans stay here after the server is stopped and started again.</p>
+      </div>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,64 C240,120 480,0 720,48 C960,96 1200,24 1440,64 L1440,120 L0,120 Z"/></svg>
+  </section>
+
+  <div class="band">
+    <div class="container">
+      <div class="table-wrap">
+        <table>
+          <caption><span data-i18n="rc_cap">Saved plans</span>: {{ plans | length }}</caption>
+          {% include "_records_head.html" %}
+          <tbody>
+            {% for p in plans %}{% include "_record_row.html" %}
+            {% else %}<tr><td colspan="8" data-i18n="rec_empty">No plans saved yet. Submit the form above to add the first record.</td></tr>{% endfor %}
+          </tbody>
+        </table>
+      </div>
+      <p class="rec-more"><a class="btn btn-glow" href="{{ url_for('index') }}#plan" data-i18n="hm_plan_h">Plan Your First Survey</a></p>
+    </div>
+  </div>
+{% endblock %}

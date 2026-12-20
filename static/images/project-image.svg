@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" width="480" height="420" role="img" aria-labelledby="t d">
+  <title id="t">Insight survey on a phone</title>
+  <desc id="d">A phone shows a survey question; a star rating is chosen and the answer flies into a results card.</desc>
+  <style>
+    .star { transform-box: fill-box; transform-origin: center; animation: tap 4s ease-in-out infinite; }
+    .s2 { animation-delay: .15s; } .s3 { animation-delay: .3s; } .s4 { animation-delay: .45s; } .s5 { animation-delay: .6s; }
+    .fly { animation: fly 4s ease-in infinite; }
+    .bar { transform-box: fill-box; transform-origin: left; animation: grow 4s ease-out infinite; }
+    .b2 { animation-delay: .2s; } .b3 { animation-delay: .4s; }
+    .prog { transform-box: fill-box; transform-origin: left; animation: prog 4s ease-in-out infinite; }
+    .float { animation: float 6s ease-in-out infinite; }
+    @keyframes tap { 0%,15% { fill: #e6e2fa; transform: scale(1); } 25%,85% { fill: #ffc24b; transform: scale(1.15); } 100% { fill: #e6e2fa; transform: scale(1); } }
+    @keyframes fly { 0%,40% { transform: translate(0,0) scale(1); opacity: 0; } 45% { opacity: 1; } 75% { transform: translate(170px,-60px) scale(.5); opacity: 1; } 80%,100% { transform: translate(170px,-60px) scale(.3); opacity: 0; } }
+    @keyframes grow { 0%,70% { transform: scaleX(.55); } 85%,100% { transform: scaleX(1); } }
+    @keyframes prog { 0% { transform: scaleX(.3); } 100% { transform: scaleX(.75); } }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .star { fill: #ffc24b; } .fly { opacity: 0; } }
+  </style>
+  <!-- phone -->
+  <g class="float">
+    <rect x="60" y="30" width="200" height="370" rx="34" fill="#17153b"/>
+    <rect x="72" y="44" width="176" height="342" rx="24" fill="#fff"/>
+    <rect x="130" y="54" width="60" height="8" rx="4" fill="#e6e2fa"/>
+    <rect x="92" y="84" width="136" height="8" rx="4" fill="#ebe7ff"/>
+    <rect class="prog" x="92" y="84" width="136" height="8" rx="4" fill="#5b3df5"/>
+    <g font-family="Segoe UI, Tahoma, Arial, sans-serif" fill="#17153b">
+      <text x="160" y="130" font-size="15" font-weight="700" text-anchor="middle">How was the</text>
+      <text x="160" y="150" font-size="15" font-weight="700" text-anchor="middle">service today?</text>
+    </g>
+    <g>
+      <path class="star"    d="M96 180 l5 10 11 2 -8 8 2 11 -10 -5 -10 5 2 -11 -8 -8 11 -2z" fill="#e6e2fa"/>
+      <path class="star s2" d="M126 180 l5 10 11 2 -8 8 2 11 -10 -5 -10 5 2 -11 -8 -8 11 -2z" fill="#e6e2fa"/>
+      <path class="star s3" d="M156 180 l5 10 11 2 -8 8 2 11 -10 -5 -10 5 2 -11 -8 -8 11 -2z" fill="#e6e2fa"/>
+      <path class="star s4" d="M186 180 l5 10 11 2 -8 8 2 11 -10 -5 -10 5 2 -11 -8 -8 11 -2z" fill="#e6e2fa"/>
+      <path class="star s5" d="M216 180 l5 10 11 2 -8 8 2 11 -10 -5 -10 5 2 -11 -8 -8 11 -2z" fill="#e6e2fa"/>
+    </g>
+    <rect x="92" y="236" width="136" height="40" rx="20" fill="#f5f3ff"/>
+    <rect x="106" y="252" width="80" height="8" rx="4" fill="#cbc2fb"/>
+    <rect x="92" y="290" width="136" height="40" rx="20" fill="#f5f3ff"/>
+    <rect x="106" y="306" width="60" height="8" rx="4" fill="#cbc2fb"/>
+    <rect x="92" y="342" width="136" height="32" rx="16" fill="#5b3df5"/>
+    <text x="160" y="363" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Send</text>
+  </g>
+  <!-- flying answer -->
+  <g class="fly"><circle cx="230" cy="200" r="16" fill="#ffc24b"/><path d="M230 191 l3 6 6 1 -5 4 1 6 -5 -3 -5 3 1 -6 -5 -4 6 -1z" fill="#fff"/></g>
+  <!-- results card -->
+  <g>
+    <path d="M300 100 C360 82 440 92 456 130 C470 166 460 230 420 248 C380 266 320 262 300 236 C282 212 280 112 300 100 Z" fill="#fff"/>
+    <text x="318" y="132" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="13" font-weight="700" fill="#17153b">Live results</text>
+    <rect x="318" y="150" width="120" height="14" rx="7" fill="#f5f3ff"/><rect class="bar" x="318" y="150" width="110" height="14" rx="7" fill="#5b3df5"/>
+    <rect x="318" y="176" width="120" height="14" rx="7" fill="#f5f3ff"/><rect class="bar b2" x="318" y="176" width="80" height="14" rx="7" fill="#12c9a5"/>
+    <rect x="318" y="202" width="120" height="14" rx="7" fill="#f5f3ff"/><rect class="bar b3" x="318" y="202" width="46" height="14" rx="7" fill="#ff6b5b"/>
+  </g>
+  <circle cx="420" cy="320" r="34" fill="#ebe7ff"/>
+  <text x="420" y="328" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="22" font-weight="700" fill="#5b3df5" text-anchor="middle">QR</text>
+</svg>

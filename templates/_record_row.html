@@ -1,0 +1,10 @@
+<tr{% if result and result.id == p.id %} class="new-record"{% endif %}>
+              <td>{{ p.record_id() }}</td>
+              <td>{{ p.establishment }}</td>
+              <td data-sector="{{ p.sector }}">{{ sector_names[p.sector] }}</td>
+              <td>{% if p.branch_mode == 'none' %}<span data-i18n="na">N/A</span>{% else %}{{ p.branches }}{% endif %}</td>
+              <td data-goal="{{ p.goal }}">{{ goal_names[p.goal] }}</td>
+              <td>{{ p.expected_responses }}</td>
+              <td class="nowrap"><span class="pill {{ {'High': 'high', 'Medium': 'medium', 'Low': 'low'}[p.predicted_reliability] }}" data-level="{{ p.predicted_reliability }}">{{ p.predicted_reliability }}</span> {{ (p.confidence * 100) | round | int }}%</td>
+              <td class="nowrap">{{ p.created_at.strftime('%Y-%m-%d %H:%M') }}</td>
+            </tr>
